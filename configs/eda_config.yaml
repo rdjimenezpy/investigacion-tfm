@@ -1,0 +1,46 @@
+# Configuración declarativa para la ingesta y EDA del TFM (DNCP / OCDS)
+version: "1.0.0"
+date: "2026-11-27"
+project: "investigacion-tfm"
+
+anhos:
+  inicio: 2010
+  fin: 2026
+
+servicios:
+  - nombre: "Planificaciones"
+    carpeta: "Planificaciones"
+    esquema: "planificaciones"
+    descripcion: "Etapa de planificacion de llamados y presupuestos"
+  - nombre: "Convocatorias"
+    carpeta: "Convocatorias"
+    esquema: "convocatorias"
+    descripcion: "Avisos de llamados, requisitos, pliegos e items licitados"
+  - nombre: "Adjudicaciones"
+    carpeta: "Adjudicaciones"
+    esquema: "adjudicaciones"
+    descripcion: "Resultados de llamados, proveedores adjudicados y montos"
+  - nombre: "Contratos"
+    carpeta: "Contratos"
+    esquema: "contratos"
+    descripcion: "Contratos firmados, garantias, hitos y pagos"
+  - nombre: "Catalogo"
+    carpeta: "Catalogo"
+    esquema: "catalogo"
+    descripcion: "Catalogo de productos y servicios Nivel 4 y Nivel 5"
+  - nombre: "Protestas_denuncias"
+    carpeta: "Protestas_denuncias"
+    esquema: "protestas"
+    descripcion: "Denuncias, protestas, resoluciones juridicas e intervinientes"
+
+licitaciones:
+  nombre: "Licitaciones"
+  carpeta: "Licitaciones"
+  esquema: "licitaciones"
+  descripcion: "Proceso completo y consolidado de contrataciones publicas OCDS"
+
+duckdb:
+  memory_limit: "16GB"
+  threads: 12
+  temp_directory: "D:/Temp/duckdb_tmp"
+  preserve_insertion_order: false
