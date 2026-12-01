@@ -1,0 +1,63 @@
+# Entornos virtuales y Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Secretos y configuración local
+.env
+.env.*
+!.env.example
+
+# Datos brutos, bases locales, modelos y salidas EDA/ML
+_tfm_eda_output/
+outputs/*
+!outputs/.gitkeep
+*.csv
+*.parquet
+*.duckdb
+*.duckdb.wal
+*.json.gz
+*.ndjson
+*.xlsx
+*.xls
+*.joblib
+*.pkl
+*.pickle
+*.log
+*.tmp
+*.bak
+*.dll
+*.so
+*.dylib
+
+# Notebooks Marimo (caché de sesión local)
+**/__marimo__/session/
+
+# Código de referencia externo / baseline (terceros y binarios)
+.baseline/
+
+# IDEs, SO y agentes
+.idea/
+.vscode/
+.antigravity/cache/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Skills locales de Antigravity (sincronizados desde RAG)
+.agents/skills/
+
+# Documentos locales
+.cheatsheet/
+
+# Makefiles
+Makefile

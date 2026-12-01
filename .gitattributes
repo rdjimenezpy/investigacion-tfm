@@ -1,0 +1,27 @@
+# Normalizar texto
+* text=auto
+
+# Scripts Python y Notebooks Marimo
+*.py text eol=lf
+*.marimo text eol=lf
+
+# SQL
+*.sql text eol=lf
+
+# R
+*.r text eol=lf
+
+# Scripts Linux
+*.sh text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+
+# Archivos binarios
+*.png binary
+*.jpg binary
+*.parquet binary
